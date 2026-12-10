@@ -1926,10 +1926,13 @@
     </mxGraphModel>
   </diagram>
   <diagram id="d0g5sFpuOUAxHv_I8Luc" name="海外变更流程">
-    <mxGraphModel dx="5516" dy="3642" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3871" dy="2600" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#9DB8F2,#9DB8F2);" value="" vertex="1">
+          <mxGeometry height="439" width="2620" x="3163" y="816" as="geometry" />
+        </mxCell>
         <mxCell id="PedefbEhx73qCBVLceVV-3" edge="1" parent="1" source="PedefbEhx73qCBVLceVV-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="PedefbEhx73qCBVLceVV-2" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -2118,7 +2121,7 @@
           <mxGeometry height="30" width="60" x="2216" y="383" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="" vertex="1">
-          <mxGeometry height="166.5" width="2180" x="3163" y="-101" as="geometry" />
+          <mxGeometry height="166.5" width="2620" x="3163" y="-101" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="" vertex="1">
           <mxGeometry height="60" width="436" x="3163" y="65.5" as="geometry" />
@@ -2142,10 +2145,10 @@
           <mxGeometry height="345.5" width="112" x="3163" y="465" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="" vertex="1">
-          <mxGeometry height="345.5" width="112" x="3163" y="810.5" as="geometry" />
+          <mxGeometry height="345.5" width="112" x="3163.5" y="1258" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="" vertex="1">
-          <mxGeometry height="345.5" width="112" x="3163" y="1156" as="geometry" />
+          <mxGeometry height="345.5" width="112" x="3163.5" y="1603.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=44;fontColor=#FFFFFF;fontStyle=1" value="变更流程" vertex="1">
           <mxGeometry height="76" width="237" x="3189" y="-46" as="geometry" />
@@ -2157,10 +2160,10 @@
           <mxGeometry height="339.5" width="324" x="3275" y="471" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="324" x="3275" y="813.5" as="geometry" />
+          <mxGeometry height="339.5" width="324" x="3275.5" y="1261" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="324" x="3275" y="1156" as="geometry" />
+          <mxGeometry height="339.5" width="324" x="3275.5" y="1603.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
           <mxGeometry height="339.5" width="436" x="3599" y="125.5" as="geometry" />
@@ -2190,28 +2193,28 @@
           <mxGeometry height="339.5" width="436" x="4907" y="471" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="3599" y="813.5" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="3599.5" y="1261" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="4035" y="813.5" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="4035.5" y="1261" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="4471" y="813.5" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="4471.5" y="1261" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="4907" y="813.5" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="4907.5" y="1261" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="3599" y="1156" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="3599.5" y="1603.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="4035" y="1156" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="4035.5" y="1603.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="4471" y="1156" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="4471.5" y="1603.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="339.5" width="436" x="4907" y="1156" as="geometry" />
+          <mxGeometry height="339.5" width="436" x="4907.5" y="1603.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=33;fontColor=#FFFFFF;fontStyle=1" value="变更方案预编写阶段" vertex="1">
           <mxGeometry height="76" width="557" x="3158.5" y="57.5" as="geometry" />
@@ -2235,35 +2238,24 @@
           <mxGeometry height="76" width="305" x="3066.5" y="611.5" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=44;fontColor=#FFFFFF;fontStyle=1;rotation=270;" value="变更技术负责人" vertex="1">
-          <mxGeometry height="76" width="335.5" x="3051.25" y="940.25" as="geometry" />
+          <mxGeometry height="76" width="335.5" x="3051.75" y="1387.75" as="geometry" />
         </mxCell>
         <mxCell id="EVbinFLnJFuzc3nT5afL-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=44;fontColor=#FFFFFF;fontStyle=1;rotation=270;" value="变更产品专家" vertex="1">
-          <mxGeometry height="76" width="305" x="3066.5" y="1290.75" as="geometry" />
+          <mxGeometry height="76" width="305" x="3067" y="1738.25" as="geometry" />
         </mxCell>
-        <mxCell id="EVbinFLnJFuzc3nT5afL-75" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="002&lt;div&gt;变更申请&lt;/div&gt;" vertex="1">
-          <mxGeometry height="226" width="226" x="3695" y="536.5" as="geometry" />
-        </mxCell>
-        <mxCell id="EVbinFLnJFuzc3nT5afL-79" edge="1" parent="1" source="EVbinFLnJFuzc3nT5afL-77" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000033;strokeWidth=4.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EVbinFLnJFuzc3nT5afL-75">
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-69" edge="1" parent="1" source="EVbinFLnJFuzc3nT5afL-75" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="ildvy-wtgb2HGTcFZyEA-68">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="EVbinFLnJFuzc3nT5afL-77" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="001&lt;div&gt;方案预编写&lt;/div&gt;" vertex="1">
-          <mxGeometry height="246" width="246" x="3315" y="185" as="geometry" />
+        <mxCell id="EVbinFLnJFuzc3nT5afL-75" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="002&lt;div&gt;变更申请&lt;/div&gt;" vertex="1">
+          <mxGeometry height="226" width="226" x="3678" y="923" as="geometry" />
         </mxCell>
-        <mxCell id="EVbinFLnJFuzc3nT5afL-78" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" value="">
-          <mxGeometry relative="1" width="120" as="geometry">
-            <Array as="points" />
-            <mxPoint x="4788" y="1007" as="sourcePoint" />
-            <mxPoint x="4908" y="1007" as="targetPoint" />
+        <mxCell id="EVbinFLnJFuzc3nT5afL-79" edge="1" parent="1" source="EVbinFLnJFuzc3nT5afL-77" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000033;strokeWidth=4.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="EVbinFLnJFuzc3nT5afL-75">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3680.999999999999" y="1375.4999999999995" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="ildvy-wtgb2HGTcFZyEA-26" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="211" width="343" x="6224" y="146" as="geometry" />
-        </mxCell>
-        <mxCell id="ildvy-wtgb2HGTcFZyEA-24" parent="ildvy-wtgb2HGTcFZyEA-26" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="60" width="343" as="geometry" />
-        </mxCell>
-        <mxCell id="ildvy-wtgb2HGTcFZyEA-25" parent="ildvy-wtgb2HGTcFZyEA-26" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
-          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        <mxCell id="EVbinFLnJFuzc3nT5afL-77" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="001&lt;div&gt;方案预编写&lt;/div&gt;" vertex="1">
+          <mxGeometry height="246" width="246" x="3301" y="911" as="geometry" />
         </mxCell>
         <mxCell id="ildvy-wtgb2HGTcFZyEA-27" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="211" width="343" x="6628" y="966" as="geometry" />
@@ -2273,6 +2265,96 @@
         </mxCell>
         <mxCell id="ildvy-wtgb2HGTcFZyEA-29" parent="ildvy-wtgb2HGTcFZyEA-27" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
           <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-30" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4082" y="551.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-31" parent="ildvy-wtgb2HGTcFZyEA-30" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="003" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-32" parent="ildvy-wtgb2HGTcFZyEA-30" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="变更准备" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-33" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4518" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-34" parent="ildvy-wtgb2HGTcFZyEA-33" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-35" parent="ildvy-wtgb2HGTcFZyEA-33" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-36" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4082" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-37" parent="ildvy-wtgb2HGTcFZyEA-36" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="006" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-38" parent="ildvy-wtgb2HGTcFZyEA-36" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="最终方案撰写" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-39" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4523.5" y="1341.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-40" parent="ildvy-wtgb2HGTcFZyEA-39" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="003" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-41" parent="ildvy-wtgb2HGTcFZyEA-39" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="最终变更方案" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-45" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4082.5" y="1338" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-46" parent="ildvy-wtgb2HGTcFZyEA-45" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="004" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-47" parent="ildvy-wtgb2HGTcFZyEA-45" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="变更方案审核/验证" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-48" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4082.5" y="1666.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-49" parent="ildvy-wtgb2HGTcFZyEA-48" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="005" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-50" parent="ildvy-wtgb2HGTcFZyEA-48" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="变更产品方案审核" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-51" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="002&lt;div&gt;变更申请&lt;/div&gt;" vertex="1">
+          <mxGeometry height="226" width="226" x="5023" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-55" connectable="0" parent="1" style="group;strokeWidth=4;strokeColor=#000033;" value="" vertex="1">
+          <mxGeometry height="211" width="343" x="4532.5" y="1665.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-56" parent="ildvy-wtgb2HGTcFZyEA-55" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="003" vertex="1">
+          <mxGeometry height="60" width="343" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-57" parent="ildvy-wtgb2HGTcFZyEA-55" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000033;strokeWidth=4;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="最终变更方案" vertex="1">
+          <mxGeometry height="151" width="343" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="" vertex="1">
+          <mxGeometry height="60" width="436" x="5347" y="65.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="339.5" width="436" x="5347" y="125.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="339.5" width="436" x="5347" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="339.5" width="436" x="5347.5" y="1261" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="339.5" width="436" x="5347.5" y="1603.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=33;fontColor=#FFFFFF;fontStyle=1" value="结束" vertex="1">
+          <mxGeometry height="76" width="557" x="5267" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-65" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="002&lt;div&gt;变更申请&lt;/div&gt;" vertex="1">
+          <mxGeometry height="226" width="226" x="5463" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="ildvy-wtgb2HGTcFZyEA-68" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=33;fontColor=#FFFFFF;fillColor=light-dark(#3E7BBB,#3E7BBB);" value="002&lt;div&gt;变更申请&lt;/div&gt;" vertex="1">
+          <mxGeometry height="226" width="226" x="4157" y="922.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
